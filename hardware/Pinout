@@ -1,1 +1,11 @@
 
+| ESP Pin / Main pin| Connected Pin | Reason|
+| --- | --- | --- |
+| 25 | L293D Enable 1 | Controls speed of motor 1|
+| 14 | L293D Enable 2| Controls Motor 2 speed |
+| 26 | L293D Input 1 | Controls Motor 1 forward |
+| 27 | L293D Input 2 | Controls Motor 1 backward |
+| 16 | L293D Input 3 | Controls Motor 2 forward |
+| 17 | L293D Input 4 | Controls Motor 2 backward |
+| GND | Breadboard GND | Connect all gnds |
+| VIN | Breadboard + | Powers ESP 32 with 7.2v thats regulated |
