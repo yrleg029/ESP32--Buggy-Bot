@@ -1,7 +1,7 @@
 # ESP32--Buggy-Bot
 This is a coverage on my process of making this buggy bot, how I made it and the internal workings of it
 
-##Background:
+### Background:
 I decided to start off making this project after having a question about how different robot vacuum cleaners are able to map out a house and navigate without hitting obstacles.  It didn't take long for me to actually just read and figure out the answer but it was interesting to see if I would be able to mimic this method of mapping an environment by myself in a robot, inspiring me to start off with this project.
 
 ## Creation Process:
