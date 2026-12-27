@@ -1,3 +1,4 @@
+
 | ESP Pin / Main Pin | Connected Pin  | Reason                                    |
 | :----------------: | :------------: | :---------------------------------------- |
 | `25`               | L293D Enable 1 | Controls Motor 1 speed                    |
